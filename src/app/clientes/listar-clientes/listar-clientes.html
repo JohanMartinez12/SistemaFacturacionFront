@@ -1,0 +1,24 @@
+<h2>Clientes</h2>
+
+<div *ngIf="cargando">Cargando...</div>
+
+<table *ngIf="!cargando">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Razón Social</th>
+      <th>Tipo Cliente</th>
+      <th>Fecha Creación</th>
+      <th>RFC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let c of Clientes">
+      <td>{{ c.id }}</td>
+      <td>{{ c.razonSocial }}</td>
+      <td>{{ c.tipoCliente}}</td>
+      <td>{{ c.fechaCreacion }}</td>
+      <td>{{ c.rfc }}</td>
+    </tr>
+  </tbody>
+</table>
